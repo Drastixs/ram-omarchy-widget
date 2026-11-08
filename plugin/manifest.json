@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ram.widget",
+  "name": "RAM",
+  "version": "1.0.0",
+  "author": "Jack Marshall",
+  "description": "RAM usage with a mini task manager",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "RAM",
+    "description": "RAM usage percentage and a mini task manager",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showPercentage": true
+    }
+  },
+  "license": "MIT"
+}
