@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "ram.widget",
-  "name": "RAM",
-  "version": "1.0.0",
+  "name": "RAM + System",
+  "version": "2.0.0",
   "author": "Jack Marshall",
-  "description": "RAM usage with a mini task manager",
+  "description": "CPU, RAM, disk, and network in the bar, with a task manager",
   "kinds": [
     "bar-widget"
   ],
@@ -12,13 +12,16 @@
     "barWidget": "Panel.qml"
   },
   "barWidget": {
-    "displayName": "RAM",
-    "description": "RAM usage percentage and a mini task manager",
+    "displayName": "RAM + System",
+    "description": "Mini bars for CPU, RAM, disk, and network, the RAM percentage, and a panel with resource tiles and a task manager",
     "category": "System",
     "allowMultiple": false,
     "defaultSection": "right",
     "defaults": {
-      "showPercentage": true
+      "showPercentage": true,
+      "lens": "mem",
+      "detail": false,
+      "grouped": true
     }
   },
   "license": "MIT"
